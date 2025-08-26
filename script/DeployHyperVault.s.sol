@@ -20,7 +20,7 @@ contract DeployHyperVault is Script {
         depositToken = ERC20(usdcTestnet);
 
         console2.log("VAULT: ", vault);
-        console2.log("DEPOSIT TOKEN: ", depositToken);
+        console2.log("DEPOSIT TOKEN: ", address(depositToken));
         
         vm.createSelectFork(network);
 
