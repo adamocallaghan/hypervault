@@ -3,4 +3,14 @@ src = "src"
 out = "out"
 libs = ["lib"]
 
-# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
+remappings = [
+    "@hyper-evm-lib=lib/hyper-evm-lib",
+    "solmate/=lib/solmate/src/",
+]
+
+[rpc_endpoints]
+testnet = "${HYPEREVM_TESTNET_RPC}"
+mainnet = "${HYPEREVM_MAINNET_RPC}"
+
+[etherscan]
+hyperevm = { key = "${HYPEREVM_ETHERSCAN_API_KEY}" }
